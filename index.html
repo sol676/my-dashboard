@@ -631,7 +631,7 @@ function analyzeReviews(list) {
   if (!list.length) return null;
 
   const total = list.length;
-  const posReviews = list.filter(r => r.rating >= 4);
+  const posReviews = list.filter(r => r.rating >= 3);
   const negReviews = list.filter(r => r.rating <= 3);
 
   const avgRating = (list.reduce((s, r) => s + r.rating, 0) / total).toFixed(2);
